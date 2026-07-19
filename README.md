@@ -8,7 +8,7 @@ This repository contains the complete codebase for all platform microservices, M
 
 ##  System Architecture Overview
 
-LENS is architected as a distributed, decoupled, event-driven microservices system. The platform orchestrates media files through a highly secure ingestion gateway, processes them across specialized GPU-accelerated deep learning inference workers, aggregates multi-modal predictions via a neural Bayesian Fusion model, and visualizes results in a premium Next.js dashboard.
+LENS is architected as a distributed, decoupled, event-driven microservices system. The platform orchestrates media files through a highly secure ingestion gateway, processes them across specialized GPU-accelerated deep learning inference workers, aggregates multi-modal predictions via a neural Bayesian Fusion model, and visualizes results in a premium Next.js dashboard .
 
 ```mermaid
 graph TD
