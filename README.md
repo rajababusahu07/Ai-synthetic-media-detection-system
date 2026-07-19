@@ -6,7 +6,7 @@ This repository contains the complete codebase for all platform microservices, M
 
 ---
 
-## 🗺️ System Architecture Overview
+##  System Architecture Overview
 
 LENS is architected as a distributed, decoupled, event-driven microservices system. The platform orchestrates media files through a highly secure ingestion gateway, processes them across specialized GPU-accelerated deep learning inference workers, aggregates multi-modal predictions via a neural Bayesian Fusion model, and visualizes results in a premium Next.js dashboard.
 
@@ -94,7 +94,7 @@ graph TD
 
 ---
 
-## 🚀 What Is Yet To Be Done (Project Roadmap)
+##  What Is Yet To Be Done (Project Roadmap)
 
 ### 1. In-Cluster Model Drift & Retraining Loops
 - [ ] **Drift Engine Deployment**: Finalize the continuous evaluation CronJob inside [ml/training](file:///d:/isafe2/ml/training) to trigger validation tests (Kolmogorov-Smirnov & PSI) on inference data.
@@ -112,7 +112,7 @@ graph TD
 
 ---
 
-## 💻 Local Quickstart
+##  Local Quickstart
 
 ### 1. Prerequisites Check
 Verify at least **16GB RAM** and **4 vCPUs** are assigned to Docker. Verify ports `3000`, `8000`, `9000`, `5432`, `6379`, and `8080` are free on the host.
